@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: "noop rule"
+    conditions:
+      - base=main
+    actions:
+      label:
+        add: ["seen"]
